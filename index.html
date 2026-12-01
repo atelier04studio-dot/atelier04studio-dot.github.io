@@ -29,9 +29,15 @@
   .arrow { font-size:22px; font-weight:300; flex:none; }
   .thumb { width:118px; height:118px; flex:none; object-fit:cover; display:block; }
   .thumb-ph { width:118px; height:118px; flex:none; border:1px solid #bbb; display:flex; align-items:center; justify-content:center; text-align:center; font-size:10px; line-height:1.7; color:#777; padding:8px; background:#EFECE5; }
-  .foot { margin-top:72px; text-align:right; }
+  .about { margin-top:72px; border-top:2px solid #111; padding-top:26px; display:flex; gap:32px; }
+  .about .lbl { font-size:12px; letter-spacing:.26em; font-weight:800; flex:none; }
+  .about .body { flex:1; }
+  .about h3 { font-size:clamp(22px,4vw,30px); font-weight:700; letter-spacing:.04em; margin-bottom:22px; }
+  .about p { font-size:14px; line-height:2.1; color:#333; }
+  .mark04 { margin-top:30px; }
+  .foot { margin-top:56px; text-align:right; }
   .sign { font-family:"Snell Roundhand", "Brush Script MT", cursive; font-size:34px; }
-  .img04 { display:block; margin:28px auto 0; max-width:520px; width:100%; height:auto; }
+  @media (max-width:560px) { .about { flex-direction:column; gap:16px; } }
   .copy { margin-top:44px; font-size:11px; letter-spacing:.18em; color:#777; display:flex; justify-content:space-between; border-top:1px solid #ccc; padding-top:14px; }
   @media (max-width:560px) {
     .thumb, .thumb-ph { width:84px; height:84px; }
@@ -63,7 +69,7 @@
     <span class="meta"><span class="name">HERBARIUM</span>
       <p class="desc">植物の記録と管理。育てている植物のプロフィールと成長の記録。</p>
       <p class="host">herbarium-atelier04.dx5jfmbdfc.chatgpt.site</p></span>
-    <span class="thumb-ph">既存の表紙画像を<br>そのまま使用</span>
+    <img class="thumb" src="cover-herbarium.jpg" alt="HERBARIUM 表紙">
     <span class="arrow">→</span>
   </a>
 
@@ -72,7 +78,7 @@
     <span class="meta"><span class="name">展覧手帖</span>
       <p class="desc">美術館・展覧会の記録。訪れた展示のメモと感想の手帖。</p>
       <p class="host">atelier04studio-dot.github.io/tenran-techo</p></span>
-    <span class="thumb-ph">既存の表紙画像を<br>そのまま使用</span>
+    <img class="thumb" src="cover-tenran.jpg" alt="展覧手帖 表紙">
     <span class="arrow">→</span>
   </a>
 
@@ -104,13 +110,26 @@
     <span class="arrow">→</span>
   </a>
 
+  <section class="about">
+    <div>
+      <p class="lbl">ABOUT ATELIER 04</p>
+      <svg class="mark04" width="170" height="140" viewBox="0 0 200 160" role="img" aria-label="04">
+        <text x="2" y="132" font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="148" font-weight="900" fill="#111">04</text>
+        <line x1="34" y1="150" x2="140" y2="8" stroke="#EE3A24" stroke-width="10" stroke-linecap="square"/>
+      </svg>
+    </div>
+    <div class="body">
+      <h3>日常に、小さなアトリエを。</h3>
+      <p>好きな作品に出会うこと。<br>心にとまった景色を残すこと。<br>植物の変化に気づくこと。</p>
+      <p style="margin-top:18px;">ATELIER 04は、そんな一人ひとりの楽しみに寄り添う、<br>小さなデジタルツールをつくるスタジオです。</p>
+    </div>
+  </section>
+
   <div class="foot">
     <p class="sign">Atelier 04</p>
-    <!-- 04画像: 既存の「04」画像ファイルを img-04.png として受け取り次第、ここに表示する（現在は未配置） -->
-    <img class="img04" src="img-04.png" alt="04" onerror="this.style.display='none'">
   </div>
 
-  <div class="copy"><span>© 2026 ATELIER 04</span><span>EST. 2026</span></div>
+  <div class="copy"><span style="font-weight:800; color:#111; letter-spacing:.06em;">ATELIER 04 <span style="color:#EE3A24;">•</span></span><span>INDEPENDENT DIGITAL STUDIO</span></div>
 </div>
 </body>
 </html>

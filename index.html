@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATELIER 04</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#F6F4EF; color:#111; font-family:"Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:880px; margin:0 auto; padding:40px 24px 64px; }
+  .topbar { display:flex; justify-content:space-between; align-items:baseline; font-size:11px; letter-spacing:.22em; font-weight:700; }
+  .topbar .r { font-weight:400; letter-spacing:.14em; color:#555; }
+  .rule { border-top:2px solid #111; margin:14px 0 0; }
+  .hero { padding:48px 0 8px; text-align:left; }
+  .hero img { width:min(520px, 88%); height:auto; display:block; }
+  .hero .tag { margin-top:28px; font-size:12px; letter-spacing:.28em; font-weight:700; }
+  .hero .sub { margin-top:10px; font-size:13px; color:#444; line-height:1.9; }
+  .apps-head { display:flex; align-items:center; gap:14px; margin:56px 0 6px; }
+  .apps-head h2 { font-size:15px; letter-spacing:.3em; font-weight:800; }
+  .apps-head .jp { font-size:12px; color:#555; letter-spacing:.1em; }
+  .scribble { flex:none; }
+  a.app { display:flex; gap:20px; align-items:center; text-decoration:none; color:#111; padding:22px 4px; border-top:1px solid #111; }
+  a.app:last-of-type { border-bottom:1px solid #111; }
+  .num { font-size:13px; font-weight:800; letter-spacing:.1em; width:34px; flex:none; }
+  .meta { flex:1; min-width:0; }
+  .name { font-size:clamp(22px, 4.6vw, 34px); font-weight:800; letter-spacing:.02em; line-height:1.15; }
+  .desc { margin-top:6px; font-size:13px; color:#444; line-height:1.8; }
+  .host { margin-top:4px; font-size:11px; letter-spacing:.08em; color:#888; }
+  .arrow { font-size:22px; font-weight:300; flex:none; }
+  .thumb { width:118px; height:118px; flex:none; object-fit:cover; display:block; }
+  .thumb-ph { width:118px; height:118px; flex:none; border:1px solid #bbb; display:flex; align-items:center; justify-content:center; text-align:center; font-size:10px; line-height:1.7; color:#777; padding:8px; background:#EFECE5; }
+  .foot { margin-top:72px; text-align:right; }
+  .sign { font-family:"Snell Roundhand", "Brush Script MT", cursive; font-size:34px; }
+  .img04 { display:block; margin:28px auto 0; max-width:520px; width:100%; height:auto; }
+  .copy { margin-top:44px; font-size:11px; letter-spacing:.18em; color:#777; display:flex; justify-content:space-between; border-top:1px solid #ccc; padding-top:14px; }
+  @media (max-width:560px) {
+    .thumb, .thumb-ph { width:84px; height:84px; }
+    a.app { gap:14px; padding:18px 2px; }
+    .num { width:26px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><span>ATELIER 04</span><span class="r">PERSONAL STUDIO — KOBE</span></div>
+  <div class="rule"></div>
+
+  <section class="hero">
+    <img src="atelier04-logo.png" alt="ATELIER 04.">
+    <p class="tag">IMAGINE. COMPOSE. CREATE.</p>
+    <p class="sub">個人制作のための小さなスタジオ。<br>日々の記録と創作のためのアプリを、少しずつ作っています。</p>
+  </section>
+
+  <div class="apps-head">
+    <h2>APPS</h2><span class="jp">アプリ一覧</span>
+    <svg class="scribble" width="46" height="34" viewBox="0 0 46 34" fill="none" aria-hidden="true">
+      <path d="M23 3 C36 2 44 9 43 17 C42 26 33 32 21 31 C10 30 3 25 4 16 C5 8 15 3 26 4 C36 5 42 10 40 17" stroke="#EE3A24" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <a class="app" href="https://herbarium-atelier04.dx5jfmbdfc.chatgpt.site/">
+    <span class="num">01</span>
+    <span class="meta"><span class="name">HERBARIUM</span>
+      <p class="desc">植物の記録と管理。育てている植物のプロフィールと成長の記録。</p>
+      <p class="host">herbarium-atelier04.dx5jfmbdfc.chatgpt.site</p></span>
+    <span class="thumb-ph">既存の表紙画像を<br>そのまま使用</span>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="app" href="https://atelier04studio-dot.github.io/tenran-techo/">
+    <span class="num">02</span>
+    <span class="meta"><span class="name">展覧手帖</span>
+      <p class="desc">美術館・展覧会の記録。訪れた展示のメモと感想の手帖。</p>
+      <p class="host">atelier04studio-dot.github.io/tenran-techo</p></span>
+    <span class="thumb-ph">既存の表紙画像を<br>そのまま使用</span>
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="app" href="https://atelier04studio-dot.github.io/private-archive/index.html">
+    <span class="num">03</span>
+    <span class="meta"><span class="name">PRIVATE ARCHIVE</span>
+      <p class="desc">個人的なアーカイブ。大切な記録をしまっておく場所。</p>
+      <p class="host">atelier04studio-dot.github.io/private-archive</p></span>
+    <img class="thumb" src="cover-private-archive.png" alt="PRIVATE ARCHIVE 表紙">
+    <span class="arrow">→</span>
+  </a>
+
+  <a class="app" href="https://pino-outings.vercel.app/">
+    <span class="num">04</span>
+    <span class="meta"><span class="name">DOGS.</span>
+      <p class="desc">愛犬ピノとのお出かけ記録。いっしょに行ける場所の手帖。（旧 PINO）</p>
+      <p class="host">pino-outings.vercel.app</p></span>
+    <img class="thumb" src="cover-dogs.png" alt="DOGS. 表紙">
+    <span class="arrow">→</span>
+  </a>
+
+
+  <a class="app" href="https://atelier04studio-dot.github.io/prompt-atelier/">
+    <span class="num">05</span>
+    <span class="meta"><span class="name">PROMPT ATELIER</span>
+      <p class="desc">画像生成AI（Midjourney／niji／PixAI／GPT）へ渡すプロンプトを組み立てるスタジオ。</p>
+      <p class="host">atelier04studio-dot.github.io/prompt-atelier</p></span>
+    <img class="thumb" src="cover-prompt-atelier.png" alt="PROMPT ATELIER 表紙">
+    <span class="arrow">→</span>
+  </a>
+
+  <div class="foot">
+    <p class="sign">Atelier 04</p>
+    <!-- 04画像: 既存の「04」画像ファイルを img-04.png として受け取り次第、ここに表示する（現在は未配置） -->
+    <img class="img04" src="img-04.png" alt="04" onerror="this.style.display='none'">
+  </div>
+
+  <div class="copy"><span>© 2026 ATELIER 04</span><span>EST. 2026</span></div>
+</div>
+</body>
+</html>
